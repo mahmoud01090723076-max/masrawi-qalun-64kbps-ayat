@@ -1,0 +1,2598 @@
+{
+ "files": 201,
+ "missing_transcripts": [],
+ "pass": 197,
+ "fail": [
+  {
+   "key": "003005",
+   "dur": 11.374,
+   "recall": 0.727,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [
+    "شي",
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003029",
+   "dur": 22.663,
+   "recall": 0.727,
+   "n_exp": 22,
+   "n_asr": 21,
+   "extra": [
+    "كل",
+    "في",
+    "في",
+    "في",
+    "شي"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003043",
+   "dur": 8.276,
+   "recall": 0.714,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [
+    "يا",
+    "كنتين"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003158",
+   "dur": 8.112,
+   "recall": 0.714,
+   "n_exp": 7,
+   "n_asr": 6,
+   "extra": [
+    "ولام"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  }
+ ],
+ "rows": [
+  {
+   "key": "003000",
+   "dur": 5.373,
+   "recall": 1.0,
+   "n_exp": 4,
+   "n_asr": 5,
+   "extra": [
+    "الف"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003001",
+   "dur": 11.229,
+   "recall": 0.875,
+   "n_exp": 8,
+   "n_asr": 9,
+   "extra": [
+    "فلا",
+    "ميم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003002",
+   "dur": 16.243,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003003",
+   "dur": 8.92,
+   "recall": 0.833,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [
+    "دل"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003004",
+   "dur": 17.251,
+   "recall": 0.917,
+   "n_exp": 12,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003005",
+   "dur": 11.374,
+   "recall": 0.727,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [
+    "شي",
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003006",
+   "dur": 14.811,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003007",
+   "dur": 64.129,
+   "recall": 0.87,
+   "n_exp": 46,
+   "n_asr": 46,
+   "extra": [
+    "والذي",
+    "في",
+    "سيغوا",
+    "فيتبعوا",
+    "وروا",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003008",
+   "dur": 18.249,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003009",
+   "dur": 17.107,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003010",
+   "dur": 20.77,
+   "recall": 0.938,
+   "n_exp": 16,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003011",
+   "dur": 20.204,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003012",
+   "dur": 13.037,
+   "recall": 0.889,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [
+    "كل"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003013",
+   "dur": 39.615,
+   "recall": 0.862,
+   "n_exp": 29,
+   "n_asr": 30,
+   "extra": [
+    "في",
+    "التقطي",
+    "في",
+    "ب",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003014",
+   "dur": 35.928,
+   "recall": 1.0,
+   "n_exp": 24,
+   "n_asr": 25,
+   "extra": [
+    "متي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003015",
+   "dur": 39.54,
+   "recall": 1.0,
+   "n_exp": 24,
+   "n_asr": 25,
+   "extra": [
+    "اون"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003016",
+   "dur": 17.076,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003017",
+   "dur": 14.567,
+   "recall": 1.0,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003018",
+   "dur": 23.492,
+   "recall": 1.0,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003019",
+   "dur": 28.615,
+   "recall": 0.962,
+   "n_exp": 26,
+   "n_asr": 26,
+   "extra": [
+    "عرش"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003020",
+   "dur": 40.328,
+   "recall": 1.0,
+   "n_exp": 26,
+   "n_asr": 27,
+   "extra": [
+    "تقراوا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003021",
+   "dur": 29.094,
+   "recall": 1.0,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003022",
+   "dur": 17.12,
+   "recall": 0.909,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003023",
+   "dur": 22.863,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 20,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003024",
+   "dur": 21.87,
+   "recall": 0.933,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003025",
+   "dur": 15.624,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003026",
+   "dur": 33.414,
+   "recall": 0.96,
+   "n_exp": 25,
+   "n_asr": 26,
+   "extra": [
+    "من",
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003027",
+   "dur": 24.878,
+   "recall": 0.905,
+   "n_exp": 21,
+   "n_asr": 21,
+   "extra": [
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003028",
+   "dur": 33.968,
+   "recall": 0.926,
+   "n_exp": 27,
+   "n_asr": 27,
+   "extra": [
+    "في",
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003029",
+   "dur": 22.663,
+   "recall": 0.727,
+   "n_exp": 22,
+   "n_asr": 21,
+   "extra": [
+    "كل",
+    "في",
+    "في",
+    "في",
+    "شي"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003030",
+   "dur": 33.36,
+   "recall": 0.962,
+   "n_exp": 26,
+   "n_asr": 27,
+   "extra": [
+    "ان",
+    "نفس"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003031",
+   "dur": 18.189,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003032",
+   "dur": 14.128,
+   "recall": 0.909,
+   "n_exp": 11,
+   "n_asr": 12,
+   "extra": [
+    "كل",
+    "و"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003033",
+   "dur": 13.868,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003034",
+   "dur": 10.461,
+   "recall": 1.0,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003035",
+   "dur": 21.077,
+   "recall": 0.944,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003036",
+   "dur": 38.537,
+   "recall": 0.958,
+   "n_exp": 24,
+   "n_asr": 28,
+   "extra": [
+    "انسا",
+    "سميت",
+    "اسميتها",
+    "مضيما",
+    "واني"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003037",
+   "dur": 48.284,
+   "recall": 0.971,
+   "n_exp": 34,
+   "n_asr": 35,
+   "extra": [
+    "كل",
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003038",
+   "dur": 19.146,
+   "recall": 0.867,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [
+    "لك",
+    "بلي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003039",
+   "dur": 30.865,
+   "recall": 0.95,
+   "n_exp": 20,
+   "n_asr": 20,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003040",
+   "dur": 19.002,
+   "recall": 0.941,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [
+    "لي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003041",
+   "dur": 26.072,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 21,
+   "extra": [
+    "ان"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003042",
+   "dur": 15.5,
+   "recall": 0.917,
+   "n_exp": 12,
+   "n_asr": 13,
+   "extra": [
+    "يا",
+    "استفاك"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003043",
+   "dur": 8.276,
+   "recall": 0.714,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [
+    "يا",
+    "كنتين"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003044",
+   "dur": 23.966,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 20,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003045",
+   "dur": 23.366,
+   "recall": 0.95,
+   "n_exp": 20,
+   "n_asr": 21,
+   "extra": [
+    "يا",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003046",
+   "dur": 8.63,
+   "recall": 0.857,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003047",
+   "dur": 26.784,
+   "recall": 0.957,
+   "n_exp": 23,
+   "n_asr": 23,
+   "extra": [
+    "لي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003048",
+   "dur": 70.964,
+   "recall": 0.96,
+   "n_exp": 50,
+   "n_asr": 50,
+   "extra": [
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003049",
+   "dur": 25.038,
+   "recall": 1.0,
+   "n_exp": 19,
+   "n_asr": 19,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003050",
+   "dur": 12.552,
+   "recall": 1.0,
+   "n_exp": 8,
+   "n_asr": 8,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003051",
+   "dur": 26.925,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 20,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003052",
+   "dur": 12.362,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003053",
+   "dur": 7.972,
+   "recall": 1.0,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003054",
+   "dur": 36.402,
+   "recall": 1.0,
+   "n_exp": 30,
+   "n_asr": 33,
+   "extra": [
+    "يا",
+    "مرسل",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003055",
+   "dur": 20.024,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003056",
+   "dur": 16.383,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003057",
+   "dur": 8.805,
+   "recall": 1.0,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003058",
+   "dur": 19.216,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003059",
+   "dur": 8.371,
+   "recall": 1.0,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003060",
+   "dur": 42.246,
+   "recall": 1.0,
+   "n_exp": 25,
+   "n_asr": 27,
+   "extra": [
+    "وانفسنا",
+    "وانفسكم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003061",
+   "dur": 18.428,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003062",
+   "dur": 10.047,
+   "recall": 1.0,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003063",
+   "dur": 38.343,
+   "recall": 1.0,
+   "n_exp": 31,
+   "n_asr": 33,
+   "extra": [
+    "يا",
+    "ان"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003064",
+   "dur": 22.364,
+   "recall": 0.867,
+   "n_exp": 15,
+   "n_asr": 16,
+   "extra": [
+    "يا",
+    "في",
+    "التولات"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003065",
+   "dur": 25.911,
+   "recall": 0.895,
+   "n_exp": 19,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003066",
+   "dur": 19.64,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003067",
+   "dur": 20.763,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003068",
+   "dur": 17.625,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003069",
+   "dur": 11.773,
+   "recall": 1.0,
+   "n_exp": 8,
+   "n_asr": 9,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003070",
+   "dur": 13.165,
+   "recall": 1.0,
+   "n_exp": 10,
+   "n_asr": 11,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003071",
+   "dur": 23.048,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003072",
+   "dur": 39.81,
+   "recall": 0.906,
+   "n_exp": 32,
+   "n_asr": 31,
+   "extra": [
+    "كل",
+    "كل"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003073",
+   "dur": 10.576,
+   "recall": 0.875,
+   "n_exp": 8,
+   "n_asr": 8,
+   "extra": [
+    "دل"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003074",
+   "dur": 45.561,
+   "recall": 0.972,
+   "n_exp": 36,
+   "n_asr": 36,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003075",
+   "dur": 12.96,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003076",
+   "dur": 34.08,
+   "recall": 0.963,
+   "n_exp": 27,
+   "n_asr": 29,
+   "extra": [
+    "لهم",
+    "في",
+    "والاسفل"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003077",
+   "dur": 35.15,
+   "recall": 1.0,
+   "n_exp": 29,
+   "n_asr": 29,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003078",
+   "dur": 48.445,
+   "recall": 0.964,
+   "n_exp": 28,
+   "n_asr": 33,
+   "extra": [
+    "لي",
+    "كونوا",
+    "رقم",
+    "و",
+    "لكن",
+    "و"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003079",
+   "dur": 26.27,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003080",
+   "dur": 56.467,
+   "recall": 0.97,
+   "n_exp": 33,
+   "n_asr": 37,
+   "extra": [
+    "معاقص",
+    "النبي",
+    "ولا",
+    "النه",
+    "معا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003081",
+   "dur": 11.384,
+   "recall": 1.0,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003082",
+   "dur": 20.971,
+   "recall": 0.929,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003083",
+   "dur": 49.612,
+   "recall": 0.966,
+   "n_exp": 29,
+   "n_asr": 30,
+   "extra": [
+    "كل",
+    "ونصر"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003084",
+   "dur": 17.266,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003085",
+   "dur": 27.223,
+   "recall": 1.0,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003086",
+   "dur": 17.535,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003087",
+   "dur": 11.105,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003088",
+   "dur": 14.223,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003089",
+   "dur": 22.763,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003090",
+   "dur": 32.769,
+   "recall": 0.875,
+   "n_exp": 24,
+   "n_asr": 24,
+   "extra": [
+    "من",
+    "افتدابه",
+    "وما"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003091",
+   "dur": 10.202,
+   "recall": 0.857,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [
+    "لا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003092",
+   "dur": 11.269,
+   "recall": 0.875,
+   "n_exp": 8,
+   "n_asr": 8,
+   "extra": [
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003093",
+   "dur": 32.242,
+   "recall": 0.958,
+   "n_exp": 24,
+   "n_asr": 24,
+   "extra": [
+    "قلوا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003094",
+   "dur": 12.786,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003095",
+   "dur": 14.866,
+   "recall": 0.909,
+   "n_exp": 11,
+   "n_asr": 12,
+   "extra": [
+    "من",
+    "لت"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003096",
+   "dur": 15.934,
+   "recall": 0.9,
+   "n_exp": 10,
+   "n_asr": 10,
+   "extra": [
+    "الذي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003097",
+   "dur": 34.512,
+   "recall": 1.0,
+   "n_exp": 25,
+   "n_asr": 26,
+   "extra": [
+    "كان"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003098",
+   "dur": 14.622,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 13,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003099",
+   "dur": 25.791,
+   "recall": 1.0,
+   "n_exp": 19,
+   "n_asr": 21,
+   "extra": [
+    "يا",
+    "عن"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003100",
+   "dur": 21.005,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 15,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003101",
+   "dur": 25.837,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003102",
+   "dur": 14.033,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 13,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003103",
+   "dur": 46.09,
+   "recall": 1.0,
+   "n_exp": 34,
+   "n_asr": 35,
+   "extra": [
+    "علي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003104",
+   "dur": 21.332,
+   "recall": 0.929,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [
+    "هو"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003105",
+   "dur": 18.493,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003106",
+   "dur": 24.709,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 18,
+   "extra": [
+    "هم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003107",
+   "dur": 12.651,
+   "recall": 1.0,
+   "n_exp": 10,
+   "n_asr": 10,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003108",
+   "dur": 15.324,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003109",
+   "dur": 11.215,
+   "recall": 0.818,
+   "n_exp": 11,
+   "n_asr": 14,
+   "extra": [
+    "و",
+    "في",
+    "و",
+    "في",
+    "و"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003110",
+   "dur": 33.16,
+   "recall": 1.0,
+   "n_exp": 23,
+   "n_asr": 23,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003111",
+   "dur": 17.775,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003112",
+   "dur": 45.058,
+   "recall": 1.0,
+   "n_exp": 35,
+   "n_asr": 37,
+   "extra": [
+    "كانوا",
+    "باا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003113",
+   "dur": 21.601,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003114",
+   "dur": 21.766,
+   "recall": 0.933,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003115",
+   "dur": 13.372,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003116",
+   "dur": 24.275,
+   "recall": 1.0,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003117",
+   "dur": 30.261,
+   "recall": 0.913,
+   "n_exp": 23,
+   "n_asr": 24,
+   "extra": [
+    "في",
+    "من",
+    "ان"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003118",
+   "dur": 38.059,
+   "recall": 1.0,
+   "n_exp": 30,
+   "n_asr": 31,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003119",
+   "dur": 44.19,
+   "recall": 1.0,
+   "n_exp": 27,
+   "n_asr": 32,
+   "extra": [
+    "قالوا",
+    "امن",
+    "واذا",
+    "لقوكم",
+    "خلق"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003120",
+   "dur": 27.418,
+   "recall": 0.952,
+   "n_exp": 21,
+   "n_asr": 21,
+   "extra": [
+    "مصير"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003121",
+   "dur": 15.965,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003122",
+   "dur": 17.984,
+   "recall": 0.917,
+   "n_exp": 12,
+   "n_asr": 12,
+   "extra": [
+    "اما"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003123",
+   "dur": 14.474,
+   "recall": 0.9,
+   "n_exp": 10,
+   "n_asr": 10,
+   "extra": [
+    "فاتكم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003124",
+   "dur": 20.454,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003125",
+   "dur": 23.252,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003126",
+   "dur": 22.813,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003127",
+   "dur": 13.774,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003128",
+   "dur": 12.741,
+   "recall": 0.917,
+   "n_exp": 12,
+   "n_asr": 12,
+   "extra": [
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003129",
+   "dur": 18.583,
+   "recall": 0.875,
+   "n_exp": 16,
+   "n_asr": 16,
+   "extra": [
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003130",
+   "dur": 15.774,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 13,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003131",
+   "dur": 7.458,
+   "recall": 0.8,
+   "n_exp": 5,
+   "n_asr": 4,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003132",
+   "dur": 7.794,
+   "recall": 1.0,
+   "n_exp": 5,
+   "n_asr": 5,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003133",
+   "dur": 15.664,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003134",
+   "dur": 20.099,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003135",
+   "dur": 24.564,
+   "recall": 1.0,
+   "n_exp": 23,
+   "n_asr": 23,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003136",
+   "dur": 21.85,
+   "recall": 1.0,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003137",
+   "dur": 14.352,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003138",
+   "dur": 10.092,
+   "recall": 1.0,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003139",
+   "dur": 12.337,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003140",
+   "dur": 31.401,
+   "recall": 0.958,
+   "n_exp": 24,
+   "n_asr": 23,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003141",
+   "dur": 8.87,
+   "recall": 1.0,
+   "n_exp": 6,
+   "n_asr": 6,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003142",
+   "dur": 15.744,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003143",
+   "dur": 16.268,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 12,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003144",
+   "dur": 31.693,
+   "recall": 0.963,
+   "n_exp": 27,
+   "n_asr": 26,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003145",
+   "dur": 26.894,
+   "recall": 1.0,
+   "n_exp": 24,
+   "n_asr": 24,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003146",
+   "dur": 26.36,
+   "recall": 0.952,
+   "n_exp": 21,
+   "n_asr": 23,
+   "extra": [
+    "ان",
+    "عول",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003147",
+   "dur": 21.776,
+   "recall": 0.947,
+   "n_exp": 19,
+   "n_asr": 19,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003148",
+   "dur": 13.231,
+   "recall": 1.0,
+   "n_exp": 10,
+   "n_asr": 10,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003149",
+   "dur": 16.363,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 13,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003150",
+   "dur": 6.944,
+   "recall": 0.833,
+   "n_exp": 6,
+   "n_asr": 5,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003151",
+   "dur": 23.094,
+   "recall": 0.947,
+   "n_exp": 19,
+   "n_asr": 19,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003152",
+   "dur": 51.702,
+   "recall": 0.925,
+   "n_exp": 40,
+   "n_asr": 39,
+   "extra": [
+    "في",
+    "دو"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003153",
+   "dur": 30.995,
+   "recall": 0.96,
+   "n_exp": 25,
+   "n_asr": 27,
+   "extra": [
+    "في",
+    "لا",
+    "خبير"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003154",
+   "dur": 91.352,
+   "recall": 0.893,
+   "n_exp": 75,
+   "n_asr": 77,
+   "extra": [
+    "غير",
+    "ضن",
+    "شي",
+    "كل",
+    "في",
+    "شي",
+    "في",
+    "يرضي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003155",
+   "dur": 24.834,
+   "recall": 1.0,
+   "n_exp": 21,
+   "n_asr": 21,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003156",
+   "dur": 41.366,
+   "recall": 0.944,
+   "n_exp": 36,
+   "n_asr": 37,
+   "extra": [
+    "يا",
+    "في",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003157",
+   "dur": 17.834,
+   "recall": 0.857,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [
+    "في",
+    "من"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003158",
+   "dur": 8.112,
+   "recall": 0.714,
+   "n_exp": 7,
+   "n_asr": 6,
+   "extra": [
+    "ولام"
+   ],
+   "leak": "",
+   "ok": false,
+   "why": "recall<0.8"
+  },
+  {
+   "key": "003159",
+   "dur": 34.761,
+   "recall": 0.967,
+   "n_exp": 30,
+   "n_asr": 33,
+   "extra": [
+    "لن",
+    "في",
+    "علي",
+    "الظنا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003160",
+   "dur": 24.192,
+   "recall": 0.944,
+   "n_exp": 18,
+   "n_asr": 18,
+   "extra": [
+    "اي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003161",
+   "dur": 21.731,
+   "recall": 0.952,
+   "n_exp": 21,
+   "n_asr": 20,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003162",
+   "dur": 15.056,
+   "recall": 1.0,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003163",
+   "dur": 9.957,
+   "recall": 1.0,
+   "n_exp": 8,
+   "n_asr": 8,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003164",
+   "dur": 28.4,
+   "recall": 0.96,
+   "n_exp": 25,
+   "n_asr": 24,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003165",
+   "dur": 28.19,
+   "recall": 0.9,
+   "n_exp": 20,
+   "n_asr": 21,
+   "extra": [
+    "ما",
+    "كل",
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003166",
+   "dur": 9.932,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003167",
+   "dur": 38.537,
+   "recall": 0.848,
+   "n_exp": 33,
+   "n_asr": 33,
+   "extra": [
+    "في",
+    "ام",
+    "يا",
+    "كولو",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003168",
+   "dur": 20.169,
+   "recall": 0.938,
+   "n_exp": 16,
+   "n_asr": 15,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003169",
+   "dur": 16.253,
+   "recall": 0.923,
+   "n_exp": 13,
+   "n_asr": 13,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003170",
+   "dur": 20.304,
+   "recall": 0.947,
+   "n_exp": 19,
+   "n_asr": 19,
+   "extra": [
+    "ميا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003171",
+   "dur": 13.564,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003172",
+   "dur": 16.986,
+   "recall": 0.933,
+   "n_exp": 15,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003173",
+   "dur": 19.734,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003174",
+   "dur": 19.047,
+   "recall": 0.867,
+   "n_exp": 15,
+   "n_asr": 15,
+   "extra": [
+    "سن",
+    "دون"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003175",
+   "dur": 18.723,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003176",
+   "dur": 24.2,
+   "recall": 0.909,
+   "n_exp": 22,
+   "n_asr": 23,
+   "extra": [
+    "في",
+    "ان",
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003177",
+   "dur": 13.834,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 12,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003178",
+   "dur": 24.531,
+   "recall": 1.0,
+   "n_exp": 17,
+   "n_asr": 17,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003179",
+   "dur": 42.19,
+   "recall": 0.972,
+   "n_exp": 36,
+   "n_asr": 36,
+   "extra": [
+    "وتتكم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003180",
+   "dur": 37.019,
+   "recall": 0.967,
+   "n_exp": 30,
+   "n_asr": 29,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003181",
+   "dur": 29.155,
+   "recall": 0.955,
+   "n_exp": 22,
+   "n_asr": 24,
+   "extra": [
+    "وقت",
+    "ذوك",
+    "عذاب"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003182",
+   "dur": 12.442,
+   "recall": 1.0,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003183",
+   "dur": 38.128,
+   "recall": 0.893,
+   "n_exp": 28,
+   "n_asr": 28,
+   "extra": [
+    "ان",
+    "كل",
+    "كنتم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003184",
+   "dur": 17.271,
+   "recall": 1.0,
+   "n_exp": 12,
+   "n_asr": 12,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003185",
+   "dur": 33.748,
+   "recall": 0.957,
+   "n_exp": 23,
+   "n_asr": 23,
+   "extra": [
+    "ما"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003186",
+   "dur": 32.679,
+   "recall": 0.958,
+   "n_exp": 24,
+   "n_asr": 25,
+   "extra": [
+    "في",
+    "فان"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003187",
+   "dur": 28.45,
+   "recall": 1.0,
+   "n_exp": 21,
+   "n_asr": 23,
+   "extra": [
+    "النهور",
+    "يشتر"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003188",
+   "dur": 24.445,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 20,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003189",
+   "dur": 12.177,
+   "recall": 0.889,
+   "n_exp": 9,
+   "n_asr": 9,
+   "extra": [
+    "شي"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003190",
+   "dur": 15.26,
+   "recall": 0.909,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003191",
+   "dur": 29.938,
+   "recall": 0.952,
+   "n_exp": 21,
+   "n_asr": 22,
+   "extra": [
+    "في",
+    "وذاب"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003192",
+   "dur": 14.966,
+   "recall": 1.0,
+   "n_exp": 11,
+   "n_asr": 11,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003193",
+   "dur": 28.366,
+   "recall": 1.0,
+   "n_exp": 20,
+   "n_asr": 21,
+   "extra": [
+    "الاسلطه"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003194",
+   "dur": 17.057,
+   "recall": 1.0,
+   "n_exp": 14,
+   "n_asr": 14,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003195",
+   "dur": 63.226,
+   "recall": 0.977,
+   "n_exp": 43,
+   "n_asr": 44,
+   "extra": [
+    "في",
+    "الانها"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003196",
+   "dur": 8.835,
+   "recall": 0.857,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [
+    "في"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003197",
+   "dur": 13.255,
+   "recall": 1.0,
+   "n_exp": 7,
+   "n_asr": 7,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003198",
+   "dur": 25.677,
+   "recall": 0.952,
+   "n_exp": 21,
+   "n_asr": 21,
+   "extra": [
+    "نسلم"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003199",
+   "dur": 37.639,
+   "recall": 0.967,
+   "n_exp": 30,
+   "n_asr": 29,
+   "extra": [],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  },
+  {
+   "key": "003200",
+   "dur": 14.058,
+   "recall": 1.0,
+   "n_exp": 10,
+   "n_asr": 11,
+   "extra": [
+    "يا"
+   ],
+   "leak": "",
+   "ok": true,
+   "why": ""
+  }
+ ]
+}
