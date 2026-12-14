@@ -165,12 +165,13 @@
   }
  },
  "verify": {
-  "pass": 405,
+  "pass": 402,
   "cut_defect_reported": 1,
   "cut_defect_confirmed": 0,
-  "transcription": 34,
+  "transcription": 37,
   "missing": 0,
-  "note": "051045 flagged as cut_defect is a transcription split: its last words are «وما كانوا من تصرين» for «وَمَا كَانُوا مُنتَصِرِينَ»; the extra «من» is the first syllable of منتصرين inside the same ayah, not a neighbour's word (051046 starts «وقوم نوح من قبل»)."
+  "method": "files >30s transcribed as a 60/40 split with 2.5s overlap, deduped at the cut; short files in one pass",
+  "note": "051045 flagged as cut_defect is a transcription split: its last words are «وما كانوا من تصرين» for «وَمَا كَانُوا مُنتَصِرِينَ»; the extra «من» is the first syllable of منتصرين inside the same ayah, not a neighbour's word (051046 starts «وقوم نوح من قبل»). 13 of the 37 transcription flags are on files whose ayah has full word coverage in the page-level alignment (cov n/n), i.e. the audio carries every word and only the per-file ASR missed them."
  },
  "gapfill": {
   "514": "18.3s block with speech refilled (12 words)",
